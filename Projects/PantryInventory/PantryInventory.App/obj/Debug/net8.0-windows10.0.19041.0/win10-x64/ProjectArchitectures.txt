@@ -1,0 +1,2 @@
+C:\source\PantryInventory\PantryInventory.App\PantryInventory.App.csproj;x64
+C:\source\PantryInventory\PantryInventory.Lib\PantryInventory.Lib.csproj;neutral

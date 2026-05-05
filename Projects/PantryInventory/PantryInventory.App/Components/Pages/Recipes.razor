@@ -1,0 +1,14 @@
+﻿@page "/recipes"
+
+@code {
+    [CascadingParameter]
+    public Layout.MainLayout Layout { get; set; }
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+        {
+            Layout.Title = "Recipes";
+        }
+    }
+}

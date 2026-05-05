@@ -1,0 +1,14 @@
+{
+    "tenantId": "c4669b84-5a7d-4b62-8a04-1c77904f89eb",
+    "client": {
+        "name": "CloudTIMs-DEV",
+        "displayName": "CloudTIMs - Development"
+    },
+    "api": {
+        "name": "CloudTIMsAPI-DEV",
+        "displayName": "CloudTIMs API - Development"
+    },
+    "swagger": {
+        
+    }
+}

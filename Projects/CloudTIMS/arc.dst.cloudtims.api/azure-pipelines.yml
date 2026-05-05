@@ -1,0 +1,42 @@
+# ASP.NET Core (.NET Framework)
+
+# Build and test ASP.NET Core projects targeting the full .NET Framework.
+# Add steps that publish symbols, save build artifacts, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/dotnet-core
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  projects: '**/*.csproj'
+  Version.Major: 1
+  Version.Minor: 0
+  Version.Revision: $[counter(variables['Version.Major'].variables['Version.Minor'], 1)]
+  IsMain: $[eq(variables['Build.SourceBranch'], 'refs/heads/main')]
+
+resources:
+  repositories:
+    - repository: buildTemplates
+      type: git
+      name: common/Common.Build-Templates
+      ref: refs/heads/main
+
+stages:
+  - stage: build
+    jobs:
+    - template: netCore-build-test.yml@buildTemplates
+      parameters:
+        projects: $(projects)
+        version: '$(Version.Major).$(Version.Minor).$(Version.Revision)'
+        runSettingsFile: ''
+
+  - stage: deploy_dev
+    displayName: Deploy to DEV    
+    condition: and(succeeded(), eq(variables.IsMain, true))
+    jobs:
+    - template: deploy-to-azure-appservice.yml@buildTemplates
+      parameters:
+        environment: 'DEV'
+        azureConnection: 'AzureRM'
+        appType: 'apiApp'
+        webAppName: 'app-dev-cloudTIMS-api'

@@ -1,0 +1,6 @@
+@arc.dst.cloudtims.api_HostAddress = http://localhost:5232
+
+GET {{arc.dst.cloudtims.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

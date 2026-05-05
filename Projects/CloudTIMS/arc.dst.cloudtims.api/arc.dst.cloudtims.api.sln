@@ -1,0 +1,69 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34322.80
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arc.Dst.CloudTims.Api", "arc.dst.cloudtims.api\Arc.Dst.CloudTims.Api.csproj", "{F4CE2C82-40A7-45F1-BE66-58DF1F5962FC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arc.Dst.CloudTims.Api.Services", "arc.dst.cloudtims.api.services\Arc.Dst.CloudTims.Api.Services.csproj", "{57B7A7B0-6BB6-416D-A7BA-E1F17D5505CE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arc.Dst.CloudTims.Api.Data", "arc.dst.cloudtims.api.data\Arc.Dst.CloudTims.Api.Data.csproj", "{2FE6B85D-1EA5-4CC8-B53D-4D812AA6FA02}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{2C1C05FD-04BE-4B9E-975D-5CC8A80ACD3A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arc.Dst.CloudTims.Api.Data.Tests", "Arc.Dst.CloudTims.Api.Data.Tests\Arc.Dst.CloudTims.Api.Data.Tests.csproj", "{95C3A704-2AB3-48E6-9A3A-3FD3C24A5C3E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arc.Dst.CloudTims.Api.Services.Tests", "Arc.Dst.CloudTims.Api.Services.Tests\Arc.Dst.CloudTims.Api.Services.Tests.csproj", "{A0BF7923-5026-4F66-ABAD-53CE2DC16132}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{452D47ED-6624-4D9B-9683-4817472BA551}"
+	ProjectSection(SolutionItems) = preProject
+		azure-pipelines.yml = azure-pipelines.yml
+		CodeCoverage.runsettings = CodeCoverage.runsettings
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arc.Dst.CloudTims.Api.Tests", "arc.dst.cloudtims.api.tests\Arc.Dst.CloudTims.Api.Tests.csproj", "{8BE0E435-618E-4BBA-993B-BEC213372577}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4CE2C82-40A7-45F1-BE66-58DF1F5962FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4CE2C82-40A7-45F1-BE66-58DF1F5962FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4CE2C82-40A7-45F1-BE66-58DF1F5962FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4CE2C82-40A7-45F1-BE66-58DF1F5962FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57B7A7B0-6BB6-416D-A7BA-E1F17D5505CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57B7A7B0-6BB6-416D-A7BA-E1F17D5505CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57B7A7B0-6BB6-416D-A7BA-E1F17D5505CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57B7A7B0-6BB6-416D-A7BA-E1F17D5505CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FE6B85D-1EA5-4CC8-B53D-4D812AA6FA02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FE6B85D-1EA5-4CC8-B53D-4D812AA6FA02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FE6B85D-1EA5-4CC8-B53D-4D812AA6FA02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FE6B85D-1EA5-4CC8-B53D-4D812AA6FA02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95C3A704-2AB3-48E6-9A3A-3FD3C24A5C3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95C3A704-2AB3-48E6-9A3A-3FD3C24A5C3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95C3A704-2AB3-48E6-9A3A-3FD3C24A5C3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95C3A704-2AB3-48E6-9A3A-3FD3C24A5C3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0BF7923-5026-4F66-ABAD-53CE2DC16132}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0BF7923-5026-4F66-ABAD-53CE2DC16132}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0BF7923-5026-4F66-ABAD-53CE2DC16132}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0BF7923-5026-4F66-ABAD-53CE2DC16132}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BE0E435-618E-4BBA-993B-BEC213372577}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BE0E435-618E-4BBA-993B-BEC213372577}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BE0E435-618E-4BBA-993B-BEC213372577}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BE0E435-618E-4BBA-993B-BEC213372577}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{95C3A704-2AB3-48E6-9A3A-3FD3C24A5C3E} = {2C1C05FD-04BE-4B9E-975D-5CC8A80ACD3A}
+		{A0BF7923-5026-4F66-ABAD-53CE2DC16132} = {2C1C05FD-04BE-4B9E-975D-5CC8A80ACD3A}
+		{8BE0E435-618E-4BBA-993B-BEC213372577} = {2C1C05FD-04BE-4B9E-975D-5CC8A80ACD3A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14F9849E-890D-483E-ADDB-2D8644A785E0}
+	EndGlobalSection
+EndGlobal

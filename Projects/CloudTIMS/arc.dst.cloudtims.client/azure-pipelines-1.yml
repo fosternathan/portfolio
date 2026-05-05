@@ -1,0 +1,25 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+
+pool:
+  vmImage: windows-latest
+
+steps:
+- task: DownloadPipelineArtifact@2
+  inputs:
+    buildType: 'specific'
+    project: 'f8387414-08d6-4a02-a442-28fe0ed1976d'
+    definition: '22'
+    specificBuildWithTriggering: true
+    buildVersionToDownload: 'latest'
+    targetPath: '$(Pipeline.Workspace)'
+
+- task: AzureFileCopy@5
+  inputs:
+    SourcePath: '$(Pipeline.Workspace)/drop/*'
+    azureSubscription: 'Pay-As-You-Go(f3bd44bd-d9d7-4777-84a3-7036e9bf39d2)'
+    Destination: 'AzureBlob'
+    storage: 'sadevcloudtimsmain'
+    ContainerName: '$web'

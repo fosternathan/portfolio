@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<RunSettings>
+	<DataCollectionRunSettings>
+		<DataCollectors>
+			<DataCollector friendlyName="Code Coverage">
+				<Configuration>
+					<CodeCoverage>
+						<Functions>
+							<Exclude>
+								<Function>^Arc.Dst.CloudTims.Api.Data\.Migrations\..*</Function>
+							</Exclude>
+						</Functions>
+						<ModulePaths>
+							<Exclude>
+								<ModulePath>.*\.Tests\.dll$</ModulePath>
+								<ModulePath>FluentAssertions.*</ModulePath>
+								<ModulePath>Moq.*</ModulePath>
+								<ModulePath>.*\\Program.cs$</ModulePath>
+								<!-- Add more ModulePath nodes here. -->
+							</Exclude>
+						</ModulePaths>
+					</CodeCoverage>
+				</Configuration>
+			</DataCollector>
+		</DataCollectors>
+	</DataCollectionRunSettings>
+</RunSettings>

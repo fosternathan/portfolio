@@ -1,0 +1,33 @@
+﻿@inherits LayoutComponentBase
+
+@using PantryInventory.Lib.Abstractions.Services
+
+@inject IPageService pageService
+
+<CascadingValue Value="this">
+    <div class="page">
+        <div class="sidebar">
+            <NavMenu title="@Title" />
+        </div>
+
+        <main>
+            <article class="content px-4">
+                @Body
+            </article>
+        </main>
+    </div>
+</CascadingValue>
+
+@code {
+    private string _title = "Pantry Inventory Keeper";
+
+    public string Title
+    {
+        get => _title;
+        set
+        {
+            _title = value;
+            StateHasChanged();
+        }
+    }
+}

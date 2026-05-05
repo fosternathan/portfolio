@@ -1,0 +1,26 @@
+﻿using Arc.Dst.CloudTims.Api.Services.Base;
+
+namespace Arc.Dst.CloudTims.Api.Services.Models
+{
+    public class Position: InsertUpdateModelBase
+    {
+        #region Properties
+
+        /// <summary>
+        /// Gets or sets the status of this position being active or not.
+        /// </summary>
+        public bool Active { get; set; }
+
+        /// <summary>
+        /// Gets or sets the unique code for this position.
+        /// </summary>
+        public string Code { get; set; } = string.Empty;
+
+        /// <summary>
+        /// Gets or sets the name of this position.
+        /// </summary>
+        public string Name { get; set; } = string.Empty;
+
+        #endregion
+    }
+}

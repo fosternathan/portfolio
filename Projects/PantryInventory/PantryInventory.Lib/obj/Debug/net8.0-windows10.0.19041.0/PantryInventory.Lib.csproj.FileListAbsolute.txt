@@ -1,0 +1,13 @@
+C:\source\PantryInventory\PantryInventory.Lib\bin\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.deps.json
+C:\source\PantryInventory\PantryInventory.Lib\bin\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.dll
+C:\source\PantryInventory\PantryInventory.Lib\bin\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.pdb
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.csproj.AssemblyReference.cache
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.GeneratedMSBuildEditorConfig.editorconfig
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.AssemblyInfoInputs.cache
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.AssemblyInfo.cs
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.csproj.CoreCompileInputs.cache
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\XamlC.stamp
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.dll
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\refint\PantryInventory.Lib.dll
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\PantryInventory.Lib.pdb
+C:\source\PantryInventory\PantryInventory.Lib\obj\Debug\net8.0-windows10.0.19041.0\ref\PantryInventory.Lib.dll

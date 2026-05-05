@@ -1,0 +1,27 @@
+﻿a {
+    text-decoration: none;
+    color: #56445D;
+    font-weight:bold;
+    padding-bottom: 30px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.homePageIcons {
+    width: 125px;
+}
+
+.homePageIconLayout {
+    width:100%;
+    height:100%;
+    display: flex;
+    justify-content: space-evenly;    
+    flex-direction: row;  
+    flex-wrap:wrap;
+}
+
+.logo {
+    width:200px;
+    margin-top: 25px;
+    margin-bottom: 75px;
+}

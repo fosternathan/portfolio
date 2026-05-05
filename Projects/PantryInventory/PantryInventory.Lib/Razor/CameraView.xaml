@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PantryInventory.Lib.Razor.CameraView"
+             xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.MAUI.Controls"
+             Title="Camera View">
+    <VerticalStackLayout>
+        <Label 
+            Text="Scanner"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <zxing:CameraBarcodeReaderView
+            x:Name="cameraBarcodeReader"
+            BarcodesDetected="BarcodesDetected" />
+    </VerticalStackLayout>
+</ContentPage>

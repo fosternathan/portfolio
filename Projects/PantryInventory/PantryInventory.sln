@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PantryInventory.App", "PantryInventory.App\PantryInventory.App.csproj", "{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PantryInventory.Lib", "PantryInventory.Lib\PantryInventory.Lib.csproj", "{E5926275-CA4F-4CBB-86D2-CC4134FC4464}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94725EDB-CF9C-4AEB-BA2D-3BEFD002CB55}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{E5926275-CA4F-4CBB-86D2-CC4134FC4464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5926275-CA4F-4CBB-86D2-CC4134FC4464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5926275-CA4F-4CBB-86D2-CC4134FC4464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5926275-CA4F-4CBB-86D2-CC4134FC4464}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {94707F7B-D44F-48C8-BD2F-AB42DD5BC987}
+	EndGlobalSection
+EndGlobal

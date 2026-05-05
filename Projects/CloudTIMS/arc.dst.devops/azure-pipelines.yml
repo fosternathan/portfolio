@@ -1,0 +1,27 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+trigger:
+- main
+
+name: Deploy Bicep files
+
+variables:
+  vmImageName: 'ubuntu-latest'
+
+  azureServiceConnection: 'Pay-As-You-Go(f3bd44bd-d9d7-4777-84a3-7036e9bf39d2)'
+  resourceGroupName: 'rg-dev-cloudtims'
+  location: 'East US'
+  templateFile: './common/modules/main.module.bicep'
+  parametersFile: './cloudTIMs/main.module.dev.bicepparam'
+pool:
+  vmImage: $(vmImageName)
+
+steps:
+- task: AzureCLI@2
+  inputs:
+    azureSubscription: 'Pay-As-You-Go(f3bd44bd-d9d7-4777-84a3-7036e9bf39d2)'
+    scriptType: 'bash'
+    scriptLocation: 'inlineScript'
+    inlineScript: 'az deployment group create -g rg-dev-cloudtims -n automatedDeployment --template-file ./common/modules/main.module.bicep --parameters ./cloudTIMs/main.module.dev.bicepparam'

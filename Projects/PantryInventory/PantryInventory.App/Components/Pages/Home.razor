@@ -1,0 +1,32 @@
+﻿@page "/"
+@using PantryInventory.Lib.ViewModels
+
+@inject HomeViewModel HomeViewModel
+
+<center>
+    <img src="images/pantry.svg" class="logo" />
+</center>
+<div class="homePageIconLayout">
+    <a href="pantries"><img src="images/cupboard_home.svg" class="homePageIcons" /><br />Pantry<br /> Locations</a>
+    <a href="groceryLists"><img src="images/groceries_home.svg" class="homePageIcons" /><br />Grocery<br /> Lists</a>
+    <a href="recipes"><img src="images/dinner_home.svg" class="homePageIcons" /><br />Recipes</a>
+    <a href="settings"><img src="images/settings_home.svg" class="homePageIcons" /><br />Settings</a>
+</div>
+
+@* <button class="btn btn-primary" @onclick="HomeViewModel.BeginScanning">Scan</button> *@
+@* <br /> *@
+@* Scan Result: @HomeViewModel.Barcodes.FirstOrDefault()?.Value *@
+
+
+@code {
+    [CascadingParameter]
+    public Layout.MainLayout Layout { get; set; }
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+        {
+            Layout.Title = "Pantry Inventory Keeper";
+        }
+    }
+}

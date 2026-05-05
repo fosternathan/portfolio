@@ -1,0 +1,30 @@
+﻿@page "/pantries"
+@using PantryInventory.Lib.Models
+@using PantryInventory.Lib.ViewModels
+
+@inject PantriesViewModel PantriesViewModel
+
+<div class="newPantry">
+    <input @bind-value="PantriesViewModel.NewPantryLocationName" />
+    <button class="btn btn-primary" @onclick="@(() => PantriesViewModel.AddPantryLocation())">Add</button>
+</div>
+<div class="grid">
+    <RadzenDataGrid Data="@PantriesViewModel.PantryLocations" AllowSorting="true" AllowAlternatingRows="true" RowClick="@((Radzen.DataGridRowMouseEventArgs<Pantry> e) => PantriesViewModel.ShowPantry(e))">
+        <Columns>
+            <RadzenDataGridColumn Property="Name" Title="Name" Width="60px" SortOrder="0" />
+            <RadzenDataGridColumn Property="ItemCount" Title="Total Items" Width="35px" TextAlign="TextAlign.Center" />
+        </Columns>
+    </RadzenDataGrid>
+</div>
+
+@code {
+    [CascadingParameter]
+    public Layout.MainLayout Layout { get; set; }
+
+    protected override void OnAfterRender(bool firstRender) {
+        if (firstRender)
+        {
+            Layout.Title = "Pantry Locations";
+        }
+    }
+}

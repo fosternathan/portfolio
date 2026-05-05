@@ -1,0 +1,81 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\obj\\Debug\\net8.0-ios\\iossimulator-x64\\scopedcss\\bundle\\PantryInventory.App.styles.css",
+      "PackagePath": "staticwebassets\\PantryInventory.App.styles.css"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\cupboard.svg",
+      "PackagePath": "staticwebassets\\images\\cupboard.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\cupboard_home.svg",
+      "PackagePath": "staticwebassets\\images\\cupboard_home.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\dinner.svg",
+      "PackagePath": "staticwebassets\\images\\dinner.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\dinner_home.svg",
+      "PackagePath": "staticwebassets\\images\\dinner_home.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\groceries.svg",
+      "PackagePath": "staticwebassets\\images\\groceries.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\groceries_home.svg",
+      "PackagePath": "staticwebassets\\images\\groceries_home.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\pantry.svg",
+      "PackagePath": "staticwebassets\\images\\pantry.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\settings.svg",
+      "PackagePath": "staticwebassets\\images\\settings.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\images\\settings_home.svg",
+      "PackagePath": "staticwebassets\\images\\settings_home.svg"
+    },
+    {
+      "Id": "C:\\source\\PantryInventory\\PantryInventory.App\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.PantryInventory.App.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.build.PantryInventory.App.props",
+      "PackagePath": "build\\PantryInventory.App.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildMultiTargeting.PantryInventory.App.props",
+      "PackagePath": "buildMultiTargeting\\PantryInventory.App.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildTransitive.PantryInventory.App.props",
+      "PackagePath": "buildTransitive\\PantryInventory.App.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

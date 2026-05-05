@@ -1,0 +1,14 @@
+﻿.grid {
+    padding-top: 10px;
+}
+
+.newPantry {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-column-gap: 10px;
+}
+
+.btn-primary {
+    background-color: #56445D;
+}
