@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\PantryInventory.App.props" />
-</Project>
